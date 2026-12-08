@@ -5,6 +5,12 @@ Features used: income, loan amount, credit history, married, graduate.
 
 Dataset: Loan Prediction dataset (Kaggle / Analytics Vidhya), in `data/loan_data.csv`.
 
+## Run without installing anything
+
+Open `loan_predictor.html` in any browser (double-click it). It runs the same Python code
+inside the browser using Pyodide, with the dataset built into the file.
+It needs internet the first time it loads.
+
 ## Setup
 
 ```
